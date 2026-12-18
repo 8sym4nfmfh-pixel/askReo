@@ -159,7 +159,7 @@
     <div class="section">
       <h2 class="section-title">Across the Internet</h2>
       <p class="skills-text">
-        GitHub: <a href="https://github.com/8sym4nfmfh-pixel" target="_blank">https://github.com/8sym4nfmfh-pixel</a>
+        GitHub: <a href="https://github.com/8sym4nfmfh-pixel" target="_blank">https://roadmap.sh/projects/single-page-cv
       </p>
     </div>
   </div>
